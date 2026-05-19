@@ -1,0 +1,22 @@
+{
+    "name": "zyrko/pokemon",
+    "autoload": {
+        "psr-4": {
+            "Mounir\\PokemonTest\\model\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Mounir\\PokemonTest\\tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Medouille",
+            "email": "121803825+Medouille089@users.noreply.github.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    }
+}
